@@ -1,0 +1,27 @@
+# Smart Network Logistics Engine (SNLE)
+
+Name: Aishwinder Singh  
+Student ID: 300218185  
+Course: COMP 251  
+
+## How to Run
+Run this in the terminal:
+python src/main.py
+
+## Features
+- Graph using adjacency list  
+- Shortest path using Dijkstra’s algorithm  
+- Cycle detection using DFS  
+- Priority queue for dispatch  
+- HashMap for depot search  
+- Trie for autocomplete  
+
+## Complexity
+- Dijkstra: O(V²)  
+- DFS: O(V + E)  
+- Trie: O(n)  
+
+## What You Can Do
+- Show network summary  
+- Find shortest path  
+- Check for cycles  
